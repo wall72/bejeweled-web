@@ -1,0 +1,15 @@
+{
+  "description": "Bejeweled - 60-second match-3 gem puzzle game",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0"
+  },
+  "license": "MIT",
+  "name": "bejeweled-web",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test",
+    "test:e2e": "playwright test"
+  },
+  "version": "1.0.0"
+}
