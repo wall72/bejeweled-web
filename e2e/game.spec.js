@@ -23,7 +23,7 @@ test('deals an 8x8 board in ready state with the v1 shell cache', async ({ page 
     await expect(page.locator('#time')).toHaveText('1:00');
     await expect(page.locator('#startBtn')).toBeEnabled();
     const sw = await page.evaluate(async () => (await fetch('sw.js')).text());
-    expect(sw).toContain("'bejeweled-v1'");
+    expect(sw).toContain("'bejeweled-v2'");
     expect(sw).toContain('apple-touch-icon.png');
 });
 
